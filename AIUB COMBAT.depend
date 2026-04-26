@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1777183469 source:g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\fighter.cpp
+	"Fighter.h"
+	"Utils.h"
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+
+1777183443 g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\fighter.h
+	"Constants.h"
+
+1777183389 g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\constants.h
+
+1777183409 g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\utils.h
+	<GL/glut.h>
+
+1777183535 source:g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<stdlib.h>
+	<time.h>
+	"Game.h"
+	"Utils.h"
+
+1777183494 g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\game.h
+	"Constants.h"
+	"Fighter.h"
+
+1777183424 source:g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\utils.cpp
+	"Utils.h"
+	<stdio.h>
+
+1777186675 source:g:\aiub\26 - 1 - semester 8\computer graphics [ f ]\final\project\trial 1\aiub combat\game.cpp
+	"Game.h"
+	"Utils.h"
+	"Fighter.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
