@@ -28,12 +28,10 @@
 - 🎛️ **Game guide & menu** – intuitive controls and information
 
 <div align="center">
-  
-  <!-- Add actual screenshots here later -->
-  <img src="https://via.placeholder.com/800x400?text=Fighting+Scene" width="80%" alt="Gameplay preview"/>
-  <br/>
-  <i>Screenshot placeholder – replace with your own game capture</i>
-</div>
+ <strong>
+⚡ May your combos be high and your shadows never fade. ⚡
+</strong>
+ </div>
 
 ---
 
@@ -150,4 +148,5 @@ Libraries: OpenGL, freeglut, standard C++
 📜 License
 This project is created for educational purposes. Feel free to use, modify, and learn from it.
 
-<div align="center"> <strong>⚡ May your combos be high and your shadows never fade. ⚡</strong> </div>
+
+ 
