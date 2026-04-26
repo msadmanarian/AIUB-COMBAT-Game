@@ -150,4 +150,4 @@ Libraries: OpenGL, freeglut, standard C++
 📜 License
 This project is created for educational purposes. Feel free to use, modify, and learn from it.
 
-<div align="center"> <strong>⚡ May your combos be high and your shadows never fade. ⚡</strong> </div> ```
+<div align="center"> <strong>⚡ May your combos be high and your shadows never fade. ⚡</strong> </div>
