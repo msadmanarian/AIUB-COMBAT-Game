@@ -6,28 +6,6 @@
 
 #define PI 3.14159265f
 
-void initFighter(Fighter* f, float startX) {
-    f->x = startX;
-    f->y = GROUND_Y;
-    f->facing = (startX < WIN_WIDTH/2) ? 1.0f : -1.0f;
-    f->health = 100;
-    f->maxHealth = 100;
-    f->blockStamina = MAX_BLOCK_STAMINA;
-    f->animState = ANIM_IDLE;
-    f->animTimer = 0;
-    f->attackPhase = ATK_NONE;
-    f->attackTimer = 0;
-    f->comboCount = 0;
-    f->lastHitTime = 0;
-    f->stunTimer = 0;
-    f->isBlocking = 0;
-    f->isDead = 0;
-    f->shoulderAngle = 0;
-    f->elbowAngle = 0;
-    f->hipAngle = 0;
-    f->kneeAngle = 0;
-    f->weaponAngle = 0;
-}
 
 void applyDamage(Fighter* target, int damage, float knockbackDir) {
     if (target->isBlocking && target->blockStamina > 0) {
